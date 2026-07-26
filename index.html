@@ -28,19 +28,30 @@
   <main>
 <section id="home">
     <div class="home-container">
-    <div class="home-text">
- <h1>Suraj Kumar Gupta</h1>
+        <div class="home-text">
+            <h1>Suraj Kumar Gupta</h1>
+            <p>
+                I'm a Bachelor's student at Model Institute of Technology (MIT)
+                with a passion for technology, web development, and video editing.
+                I enjoy learning new skills, building creative projects, and solving
+                real-world problems through technology. I'm always eager to improve
+                my knowledge and take on new challenges that help me grow both
+                personally and professionally.
+            </p>
 
-<p>
-  I'm a Bachelor's student at Model Institute of Technology (MIT) with a passion for
-  technology, web development, and video editing. I enjoy learning new skills,
-  building creative projects, and solving real-world problems through technology.
-  I'm always eager to improve my knowledge and take on new challenges that help me
-  grow both personally and professionally.
-</p>
-</div>
-<img src="Images/Suraj.png" alt="My photo" width="300">
-</div>
+        </div> <!-- home-text ends -->
+        <div class="slider" id="slider">
+            <div class="slider-track">
+                <div class="slide"> <img src="Images/Suraj.png" alt="My photo"> </div>
+                <div class="slide"> <img src="Images/Suraj 1.png" alt="My photo"> </div>
+                <div class="slide"> <img src="Images/Suraj 2.png" alt="My photo"> </div>
+                <div class="slide"> <img src="Images/Suraj 3.png" alt="My photo"> </div>
+            </div>
+            <button class="slider-btn prev">&#10094;</button>
+            <button class="slider-btn next">&#10095;</button>
+            <div class="slider-dots"></div>
+        </div> <!-- slider ends -->
+    </div> <!-- home-container ends -->
 </section>
 <hr>
 <section id="about">
@@ -227,5 +238,6 @@
   <footer>
     <p>&copy; 2026 My portfolio. All rights reserved.</p>
   </footer>
+  <script src="JS/slider.js"></script>
   </body>
   </html>
